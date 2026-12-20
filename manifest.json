@@ -1,33 +1,33 @@
 {
   "schemaVersion": 1,
-  "sequence": 3,
-  "published": "2026-09-23T09:04:52.9999999+00:00",
-  "expires": "2027-03-22T09:04:52.9999999+00:00",
+  "sequence": 4,
+  "published": "2026-12-20T08:37:41.9999999+00:00",
+  "expires": "2027-06-18T08:37:41.9999999+00:00",
   "runtimes": {
     "ollama": {
       "name": "Ollama",
-      "version": "0.34.3",
+      "version": "0.40.25",
       "homepage": "https://ollama.com/",
       "licenseUrl": "https://github.com/ollama/ollama/blob/main/LICENSE",
       "wingetId": "Ollama.Ollama",
       "installer": {
-        "url": "https://github.com/ollama/ollama/releases/download/v0.34.3/OllamaSetup.exe",
-        "sha256": "fe1cce219b07ba13982a9419bfa3697c911bf77667ee636c967baed1b06ee3a0",
-        "size": 1570198936,
+        "url": "https://github.com/ollama/ollama/releases/download/v0.40.25/OllamaSetup.exe",
+        "sha256": "60604424688d1f4faf091db6fc83b7c995124f2f5880ef49385108cd8fad2489",
+        "size": 2108669680,
         "signer": "Ollama Inc.",
         "arguments": "/SILENT /SUPPRESSMSGBOXES /NORESTART /SP-"
       }
     },
     "lmstudio": {
       "name": "LM Studio",
-      "version": "0.4.25",
+      "version": "0.4.32",
       "homepage": "https://lmstudio.ai/",
       "licenseUrl": "https://lmstudio.ai/app-terms",
       "wingetId": "ElementLabs.LMStudio",
       "installer": {
-        "url": "https://installers.lmstudio.ai/win32/x64/0.4.25-1/LM-Studio-0.4.25-1-x64.exe",
-        "sha256": "76c025ef4abf38edac36da09ce1a54d2803b3871a074b95bd9dffdb231458f0c",
-        "size": 616728536,
+        "url": "https://installers.lmstudio.ai/win32/x64/0.4.32-3/LM-Studio-0.4.32-3-x64.exe",
+        "sha256": "5c6a1f4f3e0eb59f00665c698f6d981c7048a304c0c2940a93c2d8dbbcdfc05a",
+        "size": 674773008,
         "signer": "Element Labs Inc.",
         "arguments": "/S"
       }
@@ -42,7 +42,7 @@
       "family": "Qwen3.5",
       "parameters": "0.8B",
       "quantization": "Q4_K_M",
-      "sizeBytes": 1036046583,
+      "sizeBytes": 1322069277,
       "minMemoryBytes": 0,
       "tags": [
         "small",
@@ -75,7 +75,7 @@
       "family": "Gemma 4",
       "parameters": "E2B",
       "quantization": "Q4_K_M",
-      "sizeBytes": 7162405886,
+      "sizeBytes": 4587156505,
       "minMemoryBytes": 0,
       "tags": [
         "small",
@@ -92,7 +92,7 @@
       "family": "Gemma 4",
       "parameters": "E4B",
       "quantization": "Q4_K_M",
-      "sizeBytes": 9608350718,
+      "sizeBytes": 6583656505,
       "minMemoryBytes": 0,
       "tags": [
         "chat",
@@ -125,7 +125,7 @@
       "family": "Qwen3.5",
       "parameters": "4B",
       "quantization": "Q4_K_M",
-      "sizeBytes": 3389983735,
+      "sizeBytes": 3324173934,
       "minMemoryBytes": 0,
       "tags": [
         "chat",
@@ -142,7 +142,7 @@
       "family": "Qwen3.5",
       "parameters": "9B",
       "quantization": "Q4_K_M",
-      "sizeBytes": 6594474711,
+      "sizeBytes": 6550825550,
       "minMemoryBytes": 0,
       "tags": [
         "chat",
@@ -175,7 +175,7 @@
       "family": "Gemma 4",
       "parameters": "12B",
       "quantization": "Q4_K_M",
-      "sizeBytes": 7556508396,
+      "sizeBytes": 8021618941,
       "minMemoryBytes": 0,
       "tags": [
         "chat",
@@ -208,7 +208,7 @@
       "family": "gpt-oss",
       "parameters": "21B MoE",
       "quantization": "MXFP4",
-      "sizeBytes": 13793441244,
+      "sizeBytes": 13793441566,
       "minMemoryBytes": 0,
       "tags": [
         "reasoning",
@@ -260,7 +260,7 @@
       "family": "Qwen3.5",
       "parameters": "35B MoE",
       "quantization": "Q4_K_M",
-      "sizeBytes": 23869191742,
+      "sizeBytes": 22069592181,
       "minMemoryBytes": 0,
       "tags": [
         "chat",
@@ -294,7 +294,7 @@
       "family": "Gemma 4",
       "parameters": "31B",
       "quantization": "Q4_K_M",
-      "sizeBytes": 19868981791,
+      "sizeBytes": 20385458234,
       "minMemoryBytes": 0,
       "tags": [
         "chat",
@@ -311,7 +311,7 @@
       "family": "gpt-oss",
       "parameters": "117B MoE",
       "quantization": "MXFP4",
-      "sizeBytes": 65369818941,
+      "sizeBytes": 65369819583,
       "minMemoryBytes": 0,
       "tags": [
         "reasoning",
